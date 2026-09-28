@@ -46,7 +46,7 @@ const ModernServicesSection = () => {
       id: 3,
       title: "Professional Cleaning",
       description:
-        "Our team at Edge Security Ltd specializes in providing a comprehensive range of professional cleaning services including office cleaning, industrial cleaning, and specialized sanitation.",
+        "Our team at TriAlpha specializes in providing a comprehensive range of professional security and facility services including corporate guarding, mobile patrols, and specialized protection.",
       image:
        clean1,
       icon: Brush,
@@ -156,18 +156,18 @@ const ModernServicesSection = () => {
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-primary-600 font-semibold tracking-wide text-sm uppercase mb-4"
+            className="text-primary font-semibold tracking-wide text-sm uppercase mb-4"
           >
             WE DO IT BETTER
           </motion.p>
-          <div className="w-16 h-1 bg-primary-500 mx-auto mb-6"></div>
+          <div className="w-16 h-1 bg-primary mx-auto mb-6"></div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-6"
           >
-            Edge Security <span className="text-priamary-600">EXPERTISE</span>
+            TriAlpha <span className="text-primary">EXPERTISE</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -230,7 +230,7 @@ const ModernServicesSection = () => {
                           initial={{ scale: 0, rotate: -45 }}
                           animate={{ scale: 1, rotate: 0 }}
                           transition={{ delay: 0.8, duration: 0.6 }}
-                          className="absolute top-6 right-6 w-16 h-16 bg-primary-500 rounded-full flex items-center justify-center shadow-lg backdrop-blur-sm border border-green-400/30"
+                          className="absolute top-6 right-6 w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg backdrop-blur-sm border border-primary/30"
                         >
                           <service.icon className="w-8 h-8 text-white" />
                         </motion.div>
@@ -254,7 +254,7 @@ const ModernServicesSection = () => {
                                   transition={{ delay: idx * 0.1 }}
                                   className="flex items-center justify-center gap-2"
                                 >
-                                  <div className="w-2 h-2 bg-primary-400 rounded-full"></div>
+                                  <div className="w-2 h-2 bg-primary rounded-full"></div>
                                   {feature}
                                 </motion.li>
                               ))}
@@ -281,7 +281,7 @@ const ModernServicesSection = () => {
                         initial={{ width: 0 }}
                         animate={{ width: "60px" }}
                         transition={{ delay: 0.5, duration: 0.8 }}
-                        className="h-1 bg-primary-500 rounded-full"
+                        className="h-1 bg-primary rounded-full"
                       ></motion.div>
 
                       <motion.h3
@@ -313,7 +313,7 @@ const ModernServicesSection = () => {
                         <motion.span
                           key={idx}
                           whileHover={{ scale: 1.05 }}
-                          className="px-4 py-2 bg-primary-100 text-primary-800 rounded-full text-sm font-medium border border-primary-200"
+                          className="px-4 py-2 bg-primary-100 text-primary-dark rounded-full text-sm font-medium border border-[#E6E0D5]"
                         >
                           {feature}
                         </motion.span>
@@ -329,10 +329,10 @@ const ModernServicesSection = () => {
                       <motion.button
                         whileHover={{
                           scale: 1.05,
-                          boxShadow: "0 10px 30px rgba(34, 197, 94, 0.3)",
+                          boxShadow: "0 10px 30px rgba(201, 154, 58, 0.25)",
                         }}
                         whileTap={{ scale: 0.95 }}
-                        className="bg-primary-500 hover:bg-primary-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 shadow-lg group"
+                        className="bg-primary hover:bg-primary-hover text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 shadow-md group"
                       >
                         Learn More
                         <motion.span className="inline-block ml-2 group-hover:translate-x-1 transition-transform duration-200">
@@ -366,10 +366,10 @@ const ModernServicesSection = () => {
           <motion.button
             whileHover={{
               scale: 1.05,
-              boxShadow: "0 20px 40px rgba(34, 197, 94, 0.3)",
+              boxShadow: "0 20px 40px rgba(201, 154, 58, 0.3)",
             }}
             whileTap={{ scale: 0.95 }}
-            className="bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-white px-10 py-5 rounded-full font-bold text-lg transition-all duration-300 shadow-xl"
+            className="bg-gradient-to-r from-primary to-primary-hover hover:from-primary-hover hover:to-primary text-white px-10 py-5 rounded-full font-bold text-lg transition-all duration-300 shadow-xl"
           >
             Get Started Today
           </motion.button>

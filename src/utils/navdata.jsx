@@ -1,10 +1,10 @@
 const navData = {
   topBar: {
     phone: "+44 7498506669",
-    email: "info@edgesecurity.uk",
+    email: "info@trialpha.uk",
   },
   logo: {
-    text: "Edge ",
+    text: "TriAlpha",
     subtitle: "LTD",
   },
   mainNav: [
@@ -15,9 +15,9 @@ const navData = {
       hasDropdown: true,
       dropdownItems: [
         {
-          name: "About Edge Security",
-          slug: "about-edge-security",
-          content: "About Edge Security page.",
+          name: "About TriAlpha",
+          slug: "about-trialpha",
+          content: "About TriAlpha page.",
         },
         {
           name: "Corporate Social Responsibility",

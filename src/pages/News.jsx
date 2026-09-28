@@ -10,11 +10,11 @@ function News() {
     <div className="min-h-screen bg-gray-50 py-8 space-y-12 ">
       <NewsArticle
         category="Technology"
-        categoryColor="text-blue-600"
-        title="Edge Security Introduces Online Job Portal"
+        categoryColor="text-primary-dark"
+        title="TriAlpha Introduces Online Career Portal"
         date="14 Nov 2023"
         content={[
-          "Edge Security has introduced its new job portal to streamline and enhance its recruitment process.",
+          "TriAlpha has introduced its new career portal to streamline and enhance its recruitment process.",
           "This is important for making the recruitment process easier and more efficient for both candidates and our HR team.",
           "The new portal features advanced filtering, real-time notifications, and a user-friendly interface designed to improve the overall experience.",
         ]}

@@ -18,20 +18,26 @@ const ModernFooter = () => {
   };
 
   return (
-    <footer className="bg-white text-white">
+    <footer className="bg-white text-gray-800 border-t border-[#E6E0D5]">
       {/* Main Footer Content */}
       <div className="max-w-7xl mx-auto px-4 py-12">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-8">
           {/* Logo */}
           <div className="mb-6 md:mb-0">
-            <div className="flex items-center">
-              <div className="text-3xl font-bold text-black">
-                {footerData.logo.text}
-                <span className="text-primary">Security</span>
-              </div>
-              <div className="ml-3 text-sm text-black font-medium">
-                {footerData.logo.subtitle}
+            <div className="flex items-center gap-3">
+              <img
+                src="/trialpha.jpeg"
+                alt="TriAlpha Logo"
+                className="h-12 md:h-14 w-auto object-contain rounded-md shadow-sm border border-[#E6E0D5]"
+              />
+              <div className="flex flex-col">
+                <span className="text-2xl md:text-3xl font-bold tracking-tight text-[#171717]">
+                  Tri<span className="text-primary">Alpha</span>
+                </span>
+                <span className="text-xs tracking-wider text-[#6B6B6B] font-medium uppercase">
+                  {footerData.logo.subtitle}
+                </span>
               </div>
             </div>
           </div>
@@ -60,20 +66,21 @@ const ModernFooter = () => {
         </div>
 
         {/* Divider */}
-        <div className="border-b border-primary mb-8"></div>
+        <div className="border-b border-[#E6E0D5] mb-8"></div>
 
         {/* Content Sections */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {footerData.sections.map((section, index) => (
             <div key={index} className="space-y-4">
-              <h3 className="text-lg font-semibold text-primary mb-4">
+              <h3 className="text-lg font-semibold text-[#171717] mb-4 flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-primary inline-block"></span>
                 {section.title}
               </h3>
 
               {/* Text Content */}
               {section.content.type === "text" && (
                 <div className="space-y-4">
-                  <p className="text-black text-sm leading-relaxed">
+                  <p className="text-[#343434] text-sm leading-relaxed">
                     {section.content.text}
                   </p>
                   {section.badge && (
@@ -95,7 +102,7 @@ const ModernFooter = () => {
                     <li key={linkIndex}>
                       <a
                         href={link.url}
-                        className="text-black hover:text-primary text-sm transition-colors duration-200 flex items-center group"
+                        className="text-[#343434] hover:text-primary text-sm transition-colors duration-200 flex items-center group"
                       >
                         <span className="group-hover:translate-x-1 transition-transform duration-200">
                           {link.name}
@@ -113,7 +120,7 @@ const ModernFooter = () => {
                     <li key={linkIndex}>
                       <a
                         href={link.url}
-                        className="text-black hover:text-primary text-sm transition-colors duration-200 flex items-center group"
+                        className="text-[#343434] hover:text-primary text-sm transition-colors duration-200 flex items-center group"
                       >
                         {link.name.includes("Call") && (
                           <Phone className="w-4 h-4 mr-2 text-primary" />
@@ -135,13 +142,13 @@ const ModernFooter = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-primary bg-white">
+      <div className="border-t border-[#E6E0D5] bg-[#FBF7EE]">
         <div className="max-w-7xl mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-black text-sm">{footerData.bottomText}</p>
+            <p className="text-[#6B6B6B] text-sm">{footerData.bottomText}</p>
             <div className="flex items-center mt-4 md:mt-0">
-              <span className="text-gray-500 text-xs">
-                Built with modern web technologies
+              <span className="text-[#6B6B6B] text-xs">
+                TriAlpha Security Group • Excellence in Protection
               </span>
             </div>
           </div>

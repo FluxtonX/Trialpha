@@ -24,7 +24,7 @@ const HeroCarousel = () => {
       subtitle: "SECURITY",
       highlight: "Nationwide",
       description:
-        "Edge Security Ltd is a leading security company based in London providing immense security solutions Nationwide (Manned Guarding, Loss Prevention Officers, Vacant Properties and Concierge) that fit your needs.",
+        "TriAlpha is a leading security company based in London providing immense security solutions Nationwide (Manned Guarding, Loss Prevention Officers, Vacant Properties and Concierge) that fit your needs.",
       image:
         security1,
       icon: Shield,
@@ -218,20 +218,14 @@ const HeroCarousel = () => {
                     className="flex flex-col sm:flex-row gap-4"
                   >
                     <motion.button
-                      whileHover={{
-                        scale: 1.05,
-                        backgroundColor: "bg-primary",
-                      }}
+                      whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
-                      className="bg-primary hover:bg-primary-hover text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
+                      className="bg-primary hover:bg-primary-hover text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 shadow-gold-md hover:shadow-gold-lg"
                     >
                       Get in Touch
                     </motion.button>
                     <motion.button
-                      whileHover={{
-                        scale: 1.05,
-                        backgroundColor: "rgba(255, 255, 255, 0.1)",
-                      }}
+                      whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
                       className="bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/20 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300"
                     >
@@ -274,7 +268,7 @@ const HeroCarousel = () => {
             onClick={() => goToSlide(index)}
             className={`w-3 h-3 rounded-full transition-all duration-300 ${
               index === currentSlide
-                ? "bg-primary-500 w-8"
+                ? "bg-primary w-8 shadow-gold-sm"
                 : "bg-white/40 hover:bg-white/60"
             }`}
           />
@@ -288,12 +282,12 @@ const HeroCarousel = () => {
           initial={{ width: 0 }}
           animate={{ width: "100%" }}
           transition={{ duration: 5, ease: "linear" }}
-          className="h-full bg-gradient-to-r from-primary-500 to-primary-400"
+          className="h-full bg-gradient-to-r from-primary to-primary-hover"
         />
       </div>
 
       {/* Slide Counter */}
-      <div className="absolute top-6 right-6 z-20 bg-black/50 backdrop-blur-sm rounded-full px-4 py-2">
+      <div className="absolute top-6 right-6 z-20 bg-black/50 backdrop-blur-sm rounded-full px-4 py-2 border border-white/10">
         <span className="text-white font-semibold">
           {String(currentSlide + 1).padStart(2, "0")} /{" "}
           {String(slides.length).padStart(2, "0")}
@@ -307,7 +301,7 @@ const HeroCarousel = () => {
         onClick={() => setIsAutoPlaying(!isAutoPlaying)}
         className={`absolute top-6 left-6 z-20 p-3 rounded-full transition-all duration-300 backdrop-blur-sm border border-white/20 ${
           isAutoPlaying
-            ? "bg-primary-500/20 text-primary"
+            ? "bg-primary/20 text-primary border-primary/30"
             : "bg-white/10 text-white"
         }`}
       >

@@ -8,7 +8,7 @@ const SectionHeader = ({
   title = "Location",
   imageSrc,
   imageAlt = "Section Image",
-  bgColor = "bg-primary-700",
+  bgColor = "bg-[#171717]",
   textColor = "text-white",
   breadcrumbItems = [],
   showBreadcrumb = true,
@@ -147,7 +147,7 @@ const SectionHeader = ({
 
           {/* Gradient overlay */}
           {overlayGradient && (
-            <div className="absolute inset-0 bg-gradient-to-r from-primary-700/20 via-transparent to-transparent"></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-primary/30 via-transparent to-transparent"></div>
           )}
 
           {/* Decorative corner element */}
@@ -182,8 +182,8 @@ const SectionHeader = ({
                   <motion.span
                     className={`flex items-center gap-2 transition-colors duration-200 ${
                       item.active
-                        ? "text-primary-700 font-semibold"
-                        : "text-gray-500 hover:text-primary-600 cursor-pointer"
+                        ? "text-primary font-semibold"
+                        : "text-gray-500 hover:text-primary cursor-pointer"
                     }`}
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}

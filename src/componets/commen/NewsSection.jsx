@@ -12,7 +12,7 @@ const NewsSection = () => {
       date: "August 01, 2025",
       title: "ISO 45001 & 14001 Accredited",
       description:
-        "Achievement of ISO 45001 & 14001: We are delighted to announce that Edge Security Ltd Limited has achieved ISO 14001 and ISO 45001. These...",
+        "Achievement of ISO 45001 & 14001: We are delighted to announce that TriAlpha has achieved ISO 14001 and ISO 45001. These...",
       image:
         "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop",
       icon: Award,
@@ -21,9 +21,9 @@ const NewsSection = () => {
     {
       id: 2,
       date: "August 15, 2025",
-      title: "Edge Security Introduces Online Job Portal",
+      title: "TriAlpha Introduces Online Career Portal",
       description:
-        "Edge Security has introduced its new job portal to streamline and enhance its recruitment process. This is important for making the recruitment process easier and more...",
+        "TriAlpha has introduced its new career portal to streamline and enhance its recruitment process. This is important for making the recruitment process easier and more...",
       image:
         "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=300&fit=crop",
       icon: Users,
@@ -34,7 +34,7 @@ const NewsSection = () => {
       date: "August 11, 2025",
       title: "Building A Socially Responsible Business",
       description:
-        "Edge Security is holding a meeting today, hosted by CEO Aamir Shams and other members of the lead team, in central London. The purpose of the meeting is to discuss...",
+        "TriAlpha is holding a leadership conference today, hosted by the executive management team, in central London. The purpose of the meeting is to discuss...",
       image:
         "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400&h=300&fit=crop",
       icon: Building2,
@@ -97,14 +97,14 @@ const NewsSection = () => {
           >
             Latest News
           </motion.p>
-          <div className="w-16 h-1 bg-primary-500 mx-auto mb-6"></div>
+          <div className="w-16 h-1 bg-primary mx-auto mb-6"></div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800"
           >
-            Edge Security <span className="text-primary">News</span>
+            TriAlpha <span className="text-primary">News</span>
           </motion.h2>
         </motion.div>
 
@@ -137,7 +137,7 @@ const NewsSection = () => {
 
                 {/* Category Badge */}
                 <div className="absolute top-4 left-4">
-                  <span className="bg-primary-500 text-white px-3 py-1 rounded-full text-xs font-semibold">
+                  <span className="bg-primary text-white px-3 py-1 rounded-full text-xs font-semibold">
                     {item.category}
                   </span>
                 </div>
@@ -176,7 +176,7 @@ const NewsSection = () => {
                 {/* Read More Button */}
                 <motion.button
                   whileHover={{ x: 5 }}
-                  className="flex items-center gap-2 text-primary-400 hover:text-primary-300 font-semibold text-sm transition-colors duration-300 group/btn"
+                  className="flex items-center gap-2 text-primary hover:text-primary-hover font-semibold text-sm transition-colors duration-300 group/btn"
                 >
                   Read More
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover/btn:translate-x-1" />
@@ -196,10 +196,10 @@ const NewsSection = () => {
           <motion.button
             whileHover={{
               scale: 1.05,
-              boxShadow: "0 15px 35px rgba(34, 197, 94, 0.3)",
+              boxShadow: "0 15px 35px rgba(201, 154, 58, 0.3)",
             }}
             whileTap={{ scale: 0.95 }}
-            className="bg-primary-500 hover:bg-primary-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 shadow-lg group"
+            className="bg-primary hover:bg-primary-hover text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 shadow-md group"
           >
             View All News
             <motion.span className="inline-block ml-2 group-hover:translate-x-1 transition-transform duration-200">

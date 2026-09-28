@@ -1,6 +1,6 @@
 const footerData = {
   logo: {
-    text: "Edge ",
+    text: "TriAlpha",
     subtitle: "LTD",
   },
   socialLinks: [
@@ -16,7 +16,7 @@ const footerData = {
       },
       badge: {
         text: "CYBER ESSENTIALS",
-        bgColor: "bg-blue-600",
+        bgColor: "bg-primary-hover",
       },
     },
     {
@@ -37,7 +37,7 @@ const footerData = {
       content: {
         type: "links",
         links: [
-          { name: "About Edge Security", url: "/about" },
+          { name: "About TriAlpha", url: "/who-we-are/about-trialpha" },
           { name: "CSR", url: "/csr" },
           { name: "Management", url: "/management" },
           { name: "Location", url: "/location" },
@@ -51,17 +51,17 @@ const footerData = {
         links: [
           { name: "Quality Policy", url: "/quality-policy" },
           { name: "Contact Us", url: "/contact" },
-          { name: "Mail", url: "mailto:info@edgesecurity.uk" },
+          { name: "Mail", url: "mailto:info@trialpha.uk" },
           { name: "Call Us : +44 7498506669", url: "tel:+44 7498506669" },
           {
-            name: "info@edgesecurity.uk",
-            url: "mailto:info@edgesecurity.uk",
+            name: "info@trialpha.uk",
+            url: "mailto:info@trialpha.uk",
           },
         ],
       },
     },
   ],
   bottomText:
-    "© 2025 Edge Security Ltd. All rights reserved. | Privacy Policy | Terms of Service",
+    "© 2025 TriAlpha. All rights reserved. | Privacy Policy | Terms of Service",
 };
 export default footerData;

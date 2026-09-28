@@ -104,7 +104,7 @@ const CTASection = () => {
             >
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
                 Solution to meet your{' '}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-primary-600">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-hover">
                   individual budget
                 </span>{' '}
                 and needs
@@ -144,10 +144,10 @@ const CTASection = () => {
               <motion.button
                 whileHover={{ 
                   scale: 1.05,
-                  boxShadow: "0 20px 40px rgba(34, 197, 94, 0.4)"
+                  boxShadow: "0 20px 40px rgba(201, 154, 58, 0.35)"
                 }}
                 whileTap={{ scale: 0.95 }}
-                className="group bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 shadow-2xl flex items-center gap-3"
+                className="group bg-gradient-to-r from-primary to-primary-hover hover:from-primary-hover hover:to-primary text-white px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 shadow-2xl flex items-center gap-3"
               >
                 Get in Touch
                 <motion.div
@@ -253,7 +253,7 @@ const CTASection = () => {
       {/* Animated Background Grid */}
       <div className="absolute inset-0 opacity-5">
         <div className="w-full h-full" style={{
-          backgroundImage: `radial-gradient(circle at 1px 1px, #22c55e 1px, transparent 0)`,
+          backgroundImage: `radial-gradient(circle at 1px 1px, #C99A3A 1px, transparent 0)`,
           backgroundSize: '40px 40px'
         }}></div>
       </div>

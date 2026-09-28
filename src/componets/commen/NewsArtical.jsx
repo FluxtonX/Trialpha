@@ -3,7 +3,7 @@ import { motion, useInView } from "framer-motion";
 
 const NewsArticle = ({
   category = "News",
-  categoryColor = "text-green-600",
+  categoryColor = "text-primary-dark",
   title = "ISO 45001 & 14001 Accredited",
   date = "06 Nov 2024",
   content = [],
@@ -16,9 +16,9 @@ const NewsArticle = ({
   const isInView = useInView(ref, { once: true, margin: "-50px" });
 
   const defaultContent = [
-    "We are delighted to announce that Edge Security Ltd Limited has achieved ISO 14001 and ISO 45001 accreditation!",
+    "We are delighted to announce that TriAlpha has achieved ISO 14001 and ISO 45001 accreditation!",
     "These certifications affirm our commitment to continuous improvement and maintaining the highest standards in sustainability, safety, and service delivery.",
-    "A big thank you to the entire Edge Security Ltd Limited team for their hard work in making this achievement a reality. Together, we are leading the way towards a safer and more responsible industry.",
+    "A big thank you to the entire TriAlpha team for their hard work in making this achievement a reality. Together, we are leading the way towards a safer and more responsible industry.",
   ];
 
   const articleContent = content.length > 0 ? content : defaultContent;

@@ -74,19 +74,19 @@ const ContactForm = () => {
       icon: MapPin,
       title: "Address",
       info: "39 Ernest Road RM11 3JG",
-      color: "text-primary-500",
+      color: "text-primary",
     },
     {
       icon: Phone,
       title: "Call Us",
       info: "+44 7498506669",
-      color: "text-blue-500",
+      color: "text-primary-dark",
     },
     {
       icon: Mail,
       title: "Email",
-      info: "info@edgesecurity.uk",
-      color: "text-purple-500",
+      info: "info@trialpha.uk",
+      color: "text-primary",
     },
   ];
 
@@ -98,9 +98,9 @@ const ContactForm = () => {
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute top-0 left-0 w-full h-full">
-          <div className="absolute top-20 left-20 w-32 h-32 bg-primary-500 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-40 right-32 w-48 h-48 bg-blue-400 rounded-full blur-3xl"></div>
-          <div className="absolute top-1/2 left-1/3 w-24 h-24 bg-purple-400 rounded-full blur-3xl"></div>
+          <div className="absolute top-20 left-20 w-32 h-32 bg-primary rounded-full blur-3xl"></div>
+          <div className="absolute bottom-40 right-32 w-48 h-48 bg-[#FBF7EE] rounded-full blur-3xl"></div>
+          <div className="absolute top-1/2 left-1/3 w-24 h-24 bg-primary/20 rounded-full blur-3xl"></div>
         </div>
       </div>
 
@@ -119,7 +119,7 @@ const ContactForm = () => {
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={isInView ? { opacity: 1, scale: 1 } : {}}
                 transition={{ delay: 0.2, duration: 0.6 }}
-                className="inline-flex items-center gap-2 bg-primary-100 text-primary-800 px-4 py-2 rounded-full text-sm font-semibold"
+                className="inline-flex items-center gap-2 bg-primary-100 text-primary-dark border border-[#E6E0D5] px-4 py-2 rounded-full text-sm font-semibold"
               >
                 <Mail className="w-4 h-4" />
                 CONTACT US
@@ -130,7 +130,7 @@ const ContactForm = () => {
                 className="text-4xl md:text-5xl font-bold text-gray-800 leading-tight"
               >
                 Looking for a{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-blue-600">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-hover">
                   Collaboration
                 </span>
               </motion.h2>
@@ -148,13 +148,7 @@ const ContactForm = () => {
                   className="flex items-center gap-4 group cursor-pointer"
                 >
                   <div
-                    className={`w-14 h-14 rounded-2xl flex items-center justify-center transition-all duration-300 group-hover:scale-110 ${
-                      item.color === "text-primary-500"
-                        ? "bg-primary-100 group-hover:bg-primary-200"
-                        : item.color === "text-blue-500"
-                        ? "bg-blue-100 group-hover:bg-blue-200"
-                        : "bg-purple-100 group-hover:bg-purple-200"
-                    }`}
+                    className="w-14 h-14 rounded-2xl flex items-center justify-center transition-all duration-300 group-hover:scale-110 bg-primary-100 group-hover:bg-[#F5EAD3] border border-[#E6E0D5]"
                   >
                     <item.icon className={`w-6 h-6 ${item.color}`} />
                   </div>
@@ -186,8 +180,8 @@ const ContactForm = () => {
               transition={{ delay: 0.8, duration: 0.8 }}
               className="relative"
             >
-              <div className="w-32 h-32 bg-gradient-to-br from-primary-100 to-blue-100 rounded-full opacity-60"></div>
-              <div className="absolute top-4 left-4 w-24 h-24 bg-gradient-to-br from-purple-100 to-primary-100 rounded-full opacity-40"></div>
+              <div className="w-32 h-32 bg-gradient-to-br from-primary-100 to-[#FBF7EE] rounded-full opacity-60"></div>
+              <div className="absolute top-4 left-4 w-24 h-24 bg-gradient-to-br from-[#FBF7EE] to-primary-100 rounded-full opacity-40"></div>
             </motion.div>
           </motion.div>
 
@@ -240,7 +234,7 @@ const ContactForm = () => {
                     transition={{ delay: 0.3, duration: 0.6 }}
                     className="relative group"
                   >
-                    <div className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 group-focus-within:text-primary-500 transition-colors">
+                    <div className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 group-focus-within:text-primary transition-colors">
                       <User className="w-5 h-5" />
                     </div>
                     <input
@@ -250,7 +244,7 @@ const ContactForm = () => {
                       value={formData.name}
                       onChange={handleInputChange}
                       required
-                      className="w-full pl-12 pr-4 py-4 bg-gray-50 border-2 border-gray-200 rounded-2xl focus:border-primary-500 focus:bg-white transition-all duration-300 text-gray-800 placeholder-gray-400"
+                      className="w-full pl-12 pr-4 py-4 bg-white border-2 border-[#E6E0D5] rounded-2xl focus:border-primary focus:bg-white focus:outline-none focus:ring-1 focus:ring-primary/20 transition-all duration-300 text-gray-800 placeholder-gray-400"
                     />
                   </motion.div>
 
@@ -261,7 +255,7 @@ const ContactForm = () => {
                     transition={{ delay: 0.4, duration: 0.6 }}
                     className="relative group"
                   >
-                    <div className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 group-focus-within:text-primary-500 transition-colors">
+                    <div className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 group-focus-within:text-primary transition-colors">
                       <Mail className="w-5 h-5" />
                     </div>
                     <input
@@ -271,7 +265,7 @@ const ContactForm = () => {
                       value={formData.email}
                       onChange={handleInputChange}
                       required
-                      className="w-full pl-12 pr-4 py-4 bg-gray-50 border-2 border-gray-200 rounded-2xl focus:border-primary-500 focus:bg-white transition-all duration-300 text-gray-800 placeholder-gray-400"
+                      className="w-full pl-12 pr-4 py-4 bg-white border-2 border-[#E6E0D5] rounded-2xl focus:border-primary focus:bg-white focus:outline-none focus:ring-1 focus:ring-primary/20 transition-all duration-300 text-gray-800 placeholder-gray-400"
                     />
                   </motion.div>
 
@@ -282,7 +276,7 @@ const ContactForm = () => {
                     transition={{ delay: 0.5, duration: 0.6 }}
                     className="relative group"
                   >
-                    <div className="absolute left-4 top-6 text-gray-400 group-focus-within:text-primary-500 transition-colors">
+                    <div className="absolute left-4 top-6 text-gray-400 group-focus-within:text-primary transition-colors">
                       <MessageSquare className="w-5 h-5" />
                     </div>
                     <textarea
@@ -291,7 +285,7 @@ const ContactForm = () => {
                       value={formData.message}
                       onChange={handleInputChange}
                       rows={6}
-                      className="w-full pl-12 pr-4 py-4 bg-gray-50 border-2 border-gray-200 rounded-2xl focus:border-primary-500 focus:bg-white transition-all duration-300 text-gray-800 placeholder-gray-400 resize-none"
+                      className="w-full pl-12 pr-4 py-4 bg-white border-2 border-[#E6E0D5] rounded-2xl focus:border-primary focus:bg-white focus:outline-none focus:ring-1 focus:ring-primary/20 transition-all duration-300 text-gray-800 placeholder-gray-400 resize-none"
                     ></textarea>
                   </motion.div>
 
@@ -303,12 +297,12 @@ const ContactForm = () => {
                     className="bg-gray-100 border-2 border-gray-200 rounded-2xl p-4 flex items-center justify-center"
                   >
                     <div className="flex items-center gap-3">
-                      <div className="w-6 h-6 border-2 border-primary-500 rounded bg-white flex items-center justify-center">
+                      <div className="w-6 h-6 border-2 border-primary rounded bg-white flex items-center justify-center">
                         <motion.div
                           initial={{ scale: 0 }}
                           animate={{ scale: 1 }}
                           transition={{ delay: 1, duration: 0.3 }}
-                          className="w-3 h-3 bg-primary-500 rounded-sm"
+                          className="w-3 h-3 bg-primary rounded-sm"
                         />
                       </div>
                       <span className="text-gray-600 font-medium">
@@ -334,10 +328,10 @@ const ContactForm = () => {
                       disabled={isSubmitting}
                       whileHover={{
                         scale: 1.02,
-                        boxShadow: "0 20px 40px rgba(34, 197, 94, 0.3)",
+                        boxShadow: "0 20px 40px rgba(201, 154, 58, 0.3)",
                       }}
                       whileTap={{ scale: 0.98 }}
-                      className="w-full bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 disabled:from-gray-400 disabled:to-gray-500 text-white py-4 px-8 rounded-2xl font-bold text-lg transition-all duration-300 shadow-lg flex items-center justify-center gap-3 group"
+                      className="w-full bg-gradient-to-r from-primary to-primary-hover hover:from-primary-hover hover:to-primary disabled:from-gray-400 disabled:to-gray-500 text-white py-4 px-8 rounded-2xl font-bold text-lg transition-all duration-300 shadow-lg flex items-center justify-center gap-3 group"
                     >
                       {isSubmitting ? (
                         <motion.div

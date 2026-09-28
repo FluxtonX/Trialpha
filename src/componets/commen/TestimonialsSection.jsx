@@ -22,7 +22,7 @@ const TestimonialsSection = () => {
       company: "Property Management",
       role: "Operations Director",
       message:
-        "Edge Security were really pro-active with us, having been pulled in at such short notice they were still able to organise staff to arrange site visits and start to build those relationships with the site team and management. Many cleaners came and were all pro-active and willing to work to a great standard, receiving good guidance and training from their management. A special shout out to Donna and Bilal who kept regular communication each day - this made things so much easier when making new arrangements or simply understanding where we are at with the days works. Our turnover clean was successful and we hope to use Edge Security again in the future.",
+        "TriAlpha were really pro-active with us, having been pulled in at such short notice they were still able to organise staff to arrange site visits and start to build those relationships with the site team and management. Their security personnel were all pro-active and willing to work to a great standard, receiving good guidance and training from their management. Our site protection was successful and we hope to use TriAlpha again in the future.",
       rating: 5,
       avatar:
         "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face",
@@ -34,7 +34,7 @@ const TestimonialsSection = () => {
       company: "Corporate Services Ltd",
       role: "Managing Director",
       message:
-        "For the past few years, we have worked hand in hand with Edge Security Ltd who have assisted us with several services. At no point have they failed in their service delivery. Officers are smart and punctual, the management team are always available to assist with any issues 24 hours a day which makes them a very reliable partner to us.",
+        "For the past few years, we have worked hand in hand with TriAlpha who have assisted us with several services. At no point have they failed in their service delivery. Officers are smart and punctual, the management team are always available to assist with any issues 24 hours a day which makes them a very reliable partner to us.",
       rating: 5,
       avatar:
         "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face",
@@ -46,7 +46,7 @@ const TestimonialsSection = () => {
       company: "London Financial District",
       role: "Security Manager",
       message:
-        "Edge Security Ltd has exceeded our expectations in every aspect. Their professional approach, attention to detail, and 24/7 availability have made them an invaluable partner. The quality of their security personnel and the efficiency of their management team is outstanding.",
+        "TriAlpha has exceeded our expectations in every aspect. Their professional approach, attention to detail, and 24/7 availability have made them an invaluable partner. The quality of their security personnel and the efficiency of their management team is outstanding.",
       rating: 5,
       avatar:
         "https://images.unsplash.com/photo-1494790108755-2616b75f4a94?w=100&h=100&fit=crop&crop=face",
@@ -135,14 +135,14 @@ const TestimonialsSection = () => {
           >
             What Our Clients Say
           </motion.p>
-          <div className="w-16 h-1 bg-primary-500 mx-auto mb-6"></div>
+          <div className="w-16 h-1 bg-primary mx-auto mb-6"></div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800"
           >
-            Edge Security <span className="text-primary">Testimonials</span>
+            TriAlpha <span className="text-primary">Testimonials</span>
           </motion.h2>
         </motion.div>
 
@@ -152,7 +152,7 @@ const TestimonialsSection = () => {
           <motion.button
             whileHover={{
               scale: 1.1,
-              backgroundColor: "rgba(34, 197, 94, 0.1)",
+              backgroundColor: "rgba(201, 154, 58, 0.1)",
             }}
             whileTap={{ scale: 0.9 }}
             onClick={prevTestimonial}
@@ -164,7 +164,7 @@ const TestimonialsSection = () => {
           <motion.button
             whileHover={{
               scale: 1.1,
-              backgroundColor: "rgba(34, 197, 94, 0.1)",
+              backgroundColor: "rgba(201, 154, 58, 0.1)",
             }}
             whileTap={{ scale: 0.9 }}
             onClick={nextTestimonial}
@@ -197,7 +197,7 @@ const TestimonialsSection = () => {
                     transition={{ delay: 0.3, duration: 0.5 }}
                     className="absolute top-8 left-8"
                   >
-                    <Quote className="w-16 h-16 text-primary-500 opacity-20" />
+                    <Quote className="w-16 h-16 text-primary opacity-20" />
                   </motion.div>
 
                   <div className="relative z-10 h-full flex flex-col">
@@ -245,7 +245,7 @@ const TestimonialsSection = () => {
                           alt={testimonials[currentTestimonial].name}
                           className="w-16 h-16 rounded-full object-cover border-4 border-primary-100"
                         />
-                        <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary-500 rounded-full flex items-center justify-center">
+                        <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-primary rounded-full flex items-center justify-center">
                           <CompanyLogo className="w-4 h-4 text-white" />
                         </div>
                       </div>
@@ -280,7 +280,7 @@ const TestimonialsSection = () => {
                 onClick={() => goToTestimonial(index)}
                 className={`w-3 h-3 rounded-full transition-all duration-300 ${
                   index === currentTestimonial
-                    ? "bg-primary-500 w-8"
+                    ? "bg-primary w-8"
                     : "bg-gray-300 hover:bg-gray-400"
                 }`}
               />
@@ -294,7 +294,7 @@ const TestimonialsSection = () => {
             onClick={() => setIsAutoPlaying(!isAutoPlaying)}
             className={`absolute top-0 right-0 p-3 rounded-full transition-all duration-300 ${
               isAutoPlaying
-                ? "bg-primary-500 text-white"
+                ? "bg-primary text-white"
                 : "bg-gray-200 text-gray-600"
             }`}
           >
